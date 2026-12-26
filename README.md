@@ -40,6 +40,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [lelloman / rns-rs](https://github.com/lelloman/rns-rs) - A Rust implementation of Reticulum with `no_std` protocol and transport crates, conformance and Python interop tests, and support from servers to Android and ESP32 LoRa nodes.
 * [torlando-tech / reticulum-kt](https://github.com/torlando-tech/reticulum-kt) - Kotlin implementation of the Reticulum protocol for Android and JVM, with support for TCP, UDP, BLE Mesh, RNode, I2P, Nearby Connections, and other interfaces.
 * [Reticulum-Community / Reticulum_CE](https://github.com/Reticulum-Community/Reticulum_CE) - Community-maintained fork of the Reticulum Network Stack intended as a public forum for discussion and issue reporting, and a repository for community enhancements to RNS.
+* [varna9000 / micropython-reticulum](https://github.com/varna9000/micropython-reticulum) - A MicroPython implementation of Reticulum targeting ESP32-S3 and RP2040/Pico W boards, interoperable with reference RNS for LXMF and resource transfers.
 
 ## Application Protocols
 
@@ -57,6 +58,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [jrl290 / RTNode-HeltecV4](https://github.com/jrl290/RTNode-HeltecV4) - Standalone Reticulum transport node firmware for the Heltec WiFi LoRa 32 V4 (with V3 support), featuring a configuration portal and BLE support.
 * [dobrevit / RetiMesh_Node](https://github.com/dobrevit/RetiMesh_Node) - Standalone Reticulum LoRa gateway firmware for ESP32-S3 boards, embedding microReticulum with Wi-Fi onboarding and an RNode-compatible TCP bridge.
 * [thatSFguy / reticulum-lora-mesh](https://github.com/thatSFguy/reticulum-lora-mesh) - LoRa mesh network for Reticulum exposing nodes as RNodes over USB or Bluetooth, with measured-link routing, per-hop acknowledgements, computer-free repeaters, and over-the-air updates.
+* [buildwithparallel / reticulum-rnodes](https://github.com/buildwithparallel/reticulum-rnodes) - Hardware-agnostic RNode builds, firmware modifications, and bridge scripts for multi-interface Reticulum networking.
 
 ## Gateways, Nodes and Deployments
 
@@ -67,6 +69,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [e2ret / NOEMA-RNSGate-FULL](https://github.com/e2ret/NOEMA-RNSGate-FULL) - A full-featured Reticulum mesh gateway with an integrated RNS stack, LoRa (RNode), LXMF↔MQTT bridge for Home Assistant, I2P tunneling, NomadNet node, built-in P2P chat, and a web dashboard with a terminal, node tracker, and live interface management.
 * [meshsat / MeshSat](https://github.com/meshsat/meshsat) - Gateway that carries Reticulum over bearers that cannot normally reach each other, including Meshtastic LoRa, Iridium satellite (RockBLOCK 9603 SBD and 9704 IMT), cellular SMS, AX.25, ZigBee and BLE, with cost-aware path selection so traffic prefers the free bearers. Interoperates with Python RNS. Runs as a Docker container on a Raspberry Pi.
 * [Resilum / resilum-core](https://github.com/Resilum/resilum-core) - A multi-transport Reticulum node in Rust, fully backwards compatible with the Python implementation. One peer identity across every interface the node carries — TCP/IP, UDP, Tor, I2P, Yggdrasil, QUIC, BLE and ICMP echo among them, with more added over time. A link follows whichever interface can reach the peer right now, and the destination hash does not change when one of them dies. Carries LXMF messaging and a SOCKS5 egress, and ships as a Docker image.
+* [FreeTAKTeam / Reticulum-Community-Hub](https://github.com/FreeTAKTeam/Reticulum-Community-Hub) - A community hub for groups, mission data, and emergency-management interoperability, with a Rust rewrite, LXMF transport adapter, web/desktop app, and TAK connector.
 
 ## Messengers and Voice Clients
 
@@ -82,6 +85,9 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [torlando-tech / eridanus](https://github.com/torlando-tech/eridanus) - A native Android group chat app for Reticulum Relay Chat (RRC), providing IRC-style chatrooms over Reticulum.
 * [ratspeak / Ratspeak](https://github.com/ratspeak/Ratspeak) - Native desktop and mobile LXMF client built on rsReticulum and rsLXMF, with file and image sharing, experimental voice calls, shared Channels, and LoRa/Bluetooth support.
 * [thatSFguy / reticulum-webclient](https://github.com/thatSFguy/reticulum-webclient) - Browser-based LXMF messaging and NomadNet client that connects through an RNode over Web Bluetooth/Web Serial or an rnsd daemon over WebSocket/TCP.
+* [RFnexus / partyline](https://github.com/RFnexus/partyline) - Encrypted realtime group voice rooms over Reticulum built on LXST, with room access controls, Codec2/Opus codecs, and GUI/TUI clients.
+* [thatSFguy / reticulum-mobile-app](https://github.com/thatSFguy/reticulum-mobile-app) - A native Android and iOS client for Reticulum with encrypted LXMF messaging and NomadNet browsing, without servers or accounts.
+* [kc1awv / RetiBBS](https://github.com/kc1awv/RetiBBS) - An alpha bulletin board system for Reticulum networks with Reticulum-authenticated users, multiple message boards, and ephemeral chat rooms.
 
 ## NomadNet Clients and Browsers
 
@@ -120,6 +126,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [RFnexus / FreeDVInterface](https://github.com/RFnexus/FreeDVInterface) - A CustomInterface for Reticulum that provides a plug and play, cross-platform sound modem interface for HF radios using the FreeDV API. It supports VOX, serial, and Hamilb PTT.
 * [R2AirVlad / Reticulum-Network-Over-Icom-D-star-Transceivers](https://github.com/R2AirVlad/Reticulum-Network-Over-Icom-D-star-Transceivers) - This custom RNS (reticulum.network) interface script enables transmission and reception of LXMF packets (MTU 500 bytes) through GMSK modems in Icom transceivers compatible with the D-star standard.
 * [matvik22000 / rns-over-icmp](https://github.com/matvik22000/rns-over-icmp) - This small script allows using ICMP PING packets as a transport layer for Reticulum. It consists of two parts: a client and a server. The server must have a public IP address (or any other way for the client to ping it).
+* [RFnexus / modem73](https://github.com/RFnexus/modem73) - A high-speed HF/VHF/UHF software modem providing KISS over TCP, with Reticulum integration through the modem73interface.
+* [landandair / RNS_Over_Meshtastic](https://github.com/landandair/RNS_Over_Meshtastic) - A Reticulum interface that runs RNS over Meshtastic as the underlying networking layer using existing Meshtastic hardware.
 
 ## LXMF Bots and Automation
 
@@ -145,6 +153,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [RFnexus / Reticulated](https://github.com/RFnexus/Reticulated) - Reticulum network simulator that spawns live, interactive instances controllable from a node-based web UI, with configurable topology, bitrate, MTU, and path loss.
 * [vooteleaer / Reticulum-web](https://github.com/vooteleaer/Reticulum-web) - A FastAPI and React web dashboard for monitoring Reticulum interfaces, paths, announces, and network topology.
 * [fotografm / rns-map](https://github.com/fotografm/rns-map) - A live Reticulum network visualiser showing LXMF, NomadNet, propagation, and audio nodes on a dartboard-style map.
+* [afit21 / rnfs](https://github.com/afit21/rnfs) - A distributed file system for Reticulum using IPFS/Kademlia-style lookup to discover seeders automatically, with CLI and NomadNet gateway support.
+* [roogle-dev / reticulum-phantom](https://github.com/roogle-dev/reticulum-phantom) - Decentralized, end-to-end encrypted P2P file sharing over Reticulum with a torrent-like ghost-file and seeding model.
 
 ## Guides and Examples
 
