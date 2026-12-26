@@ -36,6 +36,10 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [bergie / reticulum-js](https://github.com/bergie/reticulum-js) - A dependency-free JavaScript implementation of the Reticulum Network Stack for browsers, Node.js, and Deno, with LXMF, RFed, rngit, and WebSocket/WebRTC packages.
 * [GlassHaven / Prns](https://github.com/GlassHaven/Prns) - A high-performance Rust implementation of Reticulum built around a `no_std` core for running from microcontrollers to servers, with Rust and TypeScript/JavaScript SDKs.
 * [FreeTAKTeam / LXMF-rs](https://github.com/FreeTAKTeam/LXMF-rs) - A native Rust implementation of the Reticulum Network Stack and LXMF, including an SDK, daemons, CLI tools, and embedded/FFI surfaces.
+* [ratspeak / rsReticulum](https://github.com/ratspeak/rsReticulum) - A Rust port of Reticulum tracking the Python reference, with a suite of tools including rnsd-rs, rnstatus-rs, rnpath-rs, rnid-rs, rncp-rs, and rnodeconf-rs.
+* [lelloman / rns-rs](https://github.com/lelloman/rns-rs) - A Rust implementation of Reticulum with `no_std` protocol and transport crates, conformance and Python interop tests, and support from servers to Android and ESP32 LoRa nodes.
+* [torlando-tech / reticulum-kt](https://github.com/torlando-tech/reticulum-kt) - Kotlin implementation of the Reticulum protocol for Android and JVM, with support for TCP, UDP, BLE Mesh, RNode, I2P, Nearby Connections, and other interfaces.
+* [Reticulum-Community / Reticulum_CE](https://github.com/Reticulum-Community/Reticulum_CE) - Community-maintained fork of the Reticulum Network Stack intended as a public forum for discussion and issue reporting, and a repository for community enhancements to RNS.
 
 ## Application Protocols
 
@@ -51,6 +55,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [weltamdraht / ReticulumRasPiRelaySwitch](https://github.com/weltamdraht/ReticulumRasPiRelaySwitch) - This project switches on or off some electrical stuff if an according command is received through Reticulum's lxmf.
 * [attermann / microReticulum_Firmware](https://github.com/attermann/microReticulum_Firmware) - Fork of RNode_Firmware integrating microReticulum to implement a complete, self-contained standalone Reticulum node, with ESP32/nRF52 and native Linux targets.
 * [jrl290 / RTNode-HeltecV4](https://github.com/jrl290/RTNode-HeltecV4) - Standalone Reticulum transport node firmware for the Heltec WiFi LoRa 32 V4 (with V3 support), featuring a configuration portal and BLE support.
+* [dobrevit / RetiMesh_Node](https://github.com/dobrevit/RetiMesh_Node) - Standalone Reticulum LoRa gateway firmware for ESP32-S3 boards, embedding microReticulum with Wi-Fi onboarding and an RNode-compatible TCP bridge.
+* [thatSFguy / reticulum-lora-mesh](https://github.com/thatSFguy/reticulum-lora-mesh) - LoRa mesh network for Reticulum exposing nodes as RNodes over USB or Bluetooth, with measured-link routing, per-hop acknowledgements, computer-free repeaters, and over-the-air updates.
 
 ## Gateways, Nodes and Deployments
 
@@ -74,6 +80,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [Colorado-Mesh / mesh-client](https://github.com/Colorado-Mesh/mesh-client) - Cross-platform desktop client for Reticulum (LXMF), Meshtastic, and MeshCore on macOS, Linux, and Windows.
 * [jardous / meshchat](https://github.com/jardous/meshchat) - Two chat console applications. One very simple p2p chat console application over Reticulum. The second can communicate with other LXMF clients (Reticulum MeshChat, Sideband)
 * [torlando-tech / eridanus](https://github.com/torlando-tech/eridanus) - A native Android group chat app for Reticulum Relay Chat (RRC), providing IRC-style chatrooms over Reticulum.
+* [ratspeak / Ratspeak](https://github.com/ratspeak/Ratspeak) - Native desktop and mobile LXMF client built on rsReticulum and rsLXMF, with file and image sharing, experimental voice calls, shared Channels, and LoRa/Bluetooth support.
+* [thatSFguy / reticulum-webclient](https://github.com/thatSFguy/reticulum-webclient) - Browser-based LXMF messaging and NomadNet client that connects through an RNode over Web Bluetooth/Web Serial or an rnsd daemon over WebSocket/TCP.
 
 ## NomadNet Clients and Browsers
 
@@ -135,6 +143,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [CyberKiska / lxmf-vanity-address-generator-py](https://github.com/CyberKiska/lxmf-vanity-address-generator-py) - A simple CLI tool to generate LXMF vanity addresses in Reticulum network.
 * [attermann / ReticulumAPI](https://github.com/attermann/ReticulumAPI) - REST and WebSocket API daemon that exposes Reticulum identities, destinations, announces, paths, packets, and links over HTTP(S) and WS(S).
 * [RFnexus / Reticulated](https://github.com/RFnexus/Reticulated) - Reticulum network simulator that spawns live, interactive instances controllable from a node-based web UI, with configurable topology, bitrate, MTU, and path loss.
+* [vooteleaer / Reticulum-web](https://github.com/vooteleaer/Reticulum-web) - A FastAPI and React web dashboard for monitoring Reticulum interfaces, paths, announces, and network topology.
+* [fotografm / rns-map](https://github.com/fotografm/rns-map) - A live Reticulum network visualiser showing LXMF, NomadNet, propagation, and audio nodes on a dartboard-style map.
 
 ## Guides and Examples
 
