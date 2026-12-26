@@ -88,8 +88,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 
 ## Micron Tools and Publishing
 
-* [randogoth / micron-blog](https://codeberg.org/randogoth/micron-blog.git) - Pelican Plug-In and Theme for publishing a site in Micron markup format for Nomad Network Nodes.
-* [randogoth / md2txt](https://codeberg.org/randogoth/md2txt.git) - Transform Markdown into arcane text formats (including NomadNet format).
+* [randogoth / micron-blog](https://code.randogoth.com/randogoth/micron-blog) - Pelican Plug-In and Theme for publishing a site in Micron markup format for Nomad Network Nodes.
+* [randogoth / md2txt](https://code.randogoth.com/randogoth/md2txt) - Transform Markdown into arcane text formats (including NomadNet format).
 * [RFnexus / micron-parser-js](https://github.com/RFnexus/micron-parser-js) - A JavaScript parser for Micron, a lightweight, terminal-friendly markdown format used in NomadNet and MeshChat.
 * [fr33n0w / micron-composer](https://github.com/fr33n0w/micron-composer) - A powerful WYSIWYG editor for creating NomadNet-ready .mu pages using the Micron markup language.
 
@@ -107,7 +107,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 
 ## LXMF Bots and Automation
 
-* [randogoth / lxmf-bot](https://codeberg.org/randogoth/lxmf-bot.git) - Python class to easily develop a simple Telethon style chatbot for the LXMF protocol.
+* [randogoth / lxmf-bot](https://code.randogoth.com/randogoth/lxmf-bot) - Python class to easily develop a simple Telethon style chatbot for the LXMF protocol.
 * [Quad4-Software / LXMFy](https://github.com/Quad4-Software/LXMFy) - Extensible LXMF bot framework for the Reticulum Network with CLI, scheduling, cogs, spam protection, and offline NLP.
 * [lxmfy / ollama-bot](https://lavaforge.org/lxmfy/ollama-bot) - Interact with Ollama LLMs using LXMFy bot framework.
 * [apolosan / rns_hermes_endpoint](https://github.com/apolosan/rns_hermes_endpoint) - LXMF bridge forwarding Reticulum mesh messages to Hermes Agent for off-grid AI access.
@@ -115,7 +115,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 ## LoRa Tools
 
 * [markqvist / LoRaMon](https://github.com/markqvist/LoRaMon) - This utility allows you to sniff LoRa networks with an RNode, and dump captured packets to the console or files.
-* [randogoth / lora-transmit](https://codeberg.org/randogoth/lora-transmit.git) - Simple commandline raw LoRa packet transmitter for RNode hardware.
+* [randogoth / lora-transmit](https://code.randogoth.com/randogoth/lora-transmit) - Simple commandline raw LoRa packet transmitter for RNode hardware.
 * [0xSeren / Reticulum-Network-Planner](https://github.com/0xSeren/Reticulum-Network-Planner) - Application that computes, based on geographical data, ideal locations for a predefined number of LoRa nodes within a predefined area.
 
 ## Tools and Utilities
