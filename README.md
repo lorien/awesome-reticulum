@@ -41,6 +41,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [torlando-tech / reticulum-kt](https://github.com/torlando-tech/reticulum-kt) - Kotlin implementation of the Reticulum protocol for Android and JVM, with support for TCP, UDP, BLE Mesh, RNode, I2P, Nearby Connections, and other interfaces.
 * [Reticulum-Community / Reticulum_CE](https://github.com/Reticulum-Community/Reticulum_CE) - Community-maintained fork of the Reticulum Network Stack intended as a public forum for discussion and issue reporting, and a repository for community enhancements to RNS.
 * [varna9000 / micropython-reticulum](https://github.com/varna9000/micropython-reticulum) - A MicroPython implementation of Reticulum targeting ESP32-S3 and RP2040/Pico W boards, interoperable with reference RNS for LXMF and resource transfers.
+* [svanichkin / go-reticulum](https://github.com/svanichkin/go-reticulum) - A Go implementation of Reticulum ported from the Python reference.
 
 ## Application Protocols
 
@@ -59,6 +60,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [dobrevit / RetiMesh_Node](https://github.com/dobrevit/RetiMesh_Node) - Standalone Reticulum LoRa gateway firmware for ESP32-S3 boards, embedding microReticulum with Wi-Fi onboarding and an RNode-compatible TCP bridge.
 * [thatSFguy / reticulum-lora-mesh](https://github.com/thatSFguy/reticulum-lora-mesh) - LoRa mesh network for Reticulum exposing nodes as RNodes over USB or Bluetooth, with measured-link routing, per-hop acknowledgements, computer-free repeaters, and over-the-air updates.
 * [buildwithparallel / reticulum-rnodes](https://github.com/buildwithparallel/reticulum-rnodes) - Hardware-agnostic RNode builds, firmware modifications, and bridge scripts for multi-interface Reticulum networking.
+* [I-AM-ENGINEER / RNode_Halow_Firmware](https://github.com/I-AM-ENGINEER/RNode_Halow_Firmware) - An RNode implementation for Taixin TXW8301 Wi-Fi HaLow bridge devices, using the 802.11ah LMAC layer as a Reticulum-compatible radio transport.
+* [torlando-tech / pyxis](https://github.com/torlando-tech/pyxis) - A T-Deck firmware for LXMF built on microReticulum, supporting RNode LoRa, AutoInterface, TCP, propagation-node sync, and LXST voice calls.
 
 ## Gateways, Nodes and Deployments
 
@@ -70,6 +73,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [meshsat / MeshSat](https://github.com/meshsat/meshsat) - Gateway that carries Reticulum over bearers that cannot normally reach each other, including Meshtastic LoRa, Iridium satellite (RockBLOCK 9603 SBD and 9704 IMT), cellular SMS, AX.25, ZigBee and BLE, with cost-aware path selection so traffic prefers the free bearers. Interoperates with Python RNS. Runs as a Docker container on a Raspberry Pi.
 * [Resilum / resilum-core](https://github.com/Resilum/resilum-core) - A multi-transport Reticulum node in Rust, fully backwards compatible with the Python implementation. One peer identity across every interface the node carries — TCP/IP, UDP, Tor, I2P, Yggdrasil, QUIC, BLE and ICMP echo among them, with more added over time. A link follows whichever interface can reach the peer right now, and the destination hash does not change when one of them dies. Carries LXMF messaging and a SOCKS5 egress, and ships as a Docker image.
 * [FreeTAKTeam / Reticulum-Community-Hub](https://github.com/FreeTAKTeam/Reticulum-Community-Hub) - A community hub for groups, mission data, and emergency-management interoperability, with a Rust rewrite, LXMF transport adapter, web/desktop app, and TAK connector.
+* [buildwithparallel / haven-manet-ip-mesh-radio](https://github.com/buildwithparallel/haven-manet-ip-mesh-radio) - A MANET IP mesh radio toolkit for OpenWrt/HaLow nodes with Reticulum encrypted overlay integration and ATAK support.
+* [RelayFabric / RelayFabric](https://github.com/RelayFabric/RelayFabric) - A privacy-first, protocol-pluggable gateway bridging Reticulum/LXMF with Signal, Meshtastic, MeshCore, Bitchat, Nostr, XMPP, and other networks.
 
 ## Messengers and Voice Clients
 
@@ -88,6 +93,10 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [RFnexus / partyline](https://github.com/RFnexus/partyline) - Encrypted realtime group voice rooms over Reticulum built on LXST, with room access controls, Codec2/Opus codecs, and GUI/TUI clients.
 * [thatSFguy / reticulum-mobile-app](https://github.com/thatSFguy/reticulum-mobile-app) - A native Android and iOS client for Reticulum with encrypted LXMF messaging and NomadNet browsing, without servers or accounts.
 * [kc1awv / RetiBBS](https://github.com/kc1awv/RetiBBS) - An alpha bulletin board system for Reticulum networks with Reticulum-authenticated users, multiple message boards, and ephemeral chat rooms.
+* [vicliu624 / trail-mate](https://github.com/vicliu624/trail-mate) - An offline-first handheld system with GPS navigation, LoRa communication, and team situational awareness, including an on-device Reticulum/LXMF runtime.
+* [torlando-tech / Columba-iOS](https://github.com/torlando-tech/Columba-iOS) - The iOS version of Columba, providing native LXMF messaging over Reticulum networks.
+* [fr33n0w / radio-lxst](https://github.com/fr33n0w/radio-lxst) - Internet radio broadcast over Reticulum LXST with server and client support, compatible with Sideband, Columba, rnphone, and other LXST clients.
+* [thatSFguy / reticulum-group-chat](https://github.com/thatSFguy/reticulum-group-chat) - A pure-Go LXMF group-chat hub that relays encrypted many-to-many text chat over LoRa, TCP, and mixed meshes as a single static binary.
 
 ## NomadNet Clients and Browsers
 
@@ -107,6 +116,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [voidw0rks/nomad-pages](https://codeberg.org/voidw0rks/nomad-pages) - A very simple page server for nomadnet, nomadnet-node compatible.
 * [iz0kew / camera-ascii-nomadnet](https://github.com/iz0kew/camera-ascii-nomadnet) - Serves an ONVIF/RTSP camera snapshot as ASCII art on a NomadNet page, with a low-bandwidth mono mode for LoRa interfaces and a Flask web UI for live preview/configuration.
 * [RFnexus / Retipedia](https://github.com/RFnexus/Retipedia) - A searchable, offline `.zim` wiki for NomadNet.
+* [Nezugi / nomadNews](https://github.com/Nezugi/nomadNews) - A community news portal for NomadNet nodes with categories, editorial workflow, comments, breaking news, and an LXMF bot for submissions and subscriptions.
 
 ## Micron Tools and Publishing
 
