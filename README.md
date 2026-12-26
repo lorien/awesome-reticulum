@@ -42,6 +42,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [Reticulum-Community / Reticulum_CE](https://github.com/Reticulum-Community/Reticulum_CE) - Community-maintained fork of the Reticulum Network Stack intended as a public forum for discussion and issue reporting, and a repository for community enhancements to RNS.
 * [varna9000 / micropython-reticulum](https://github.com/varna9000/micropython-reticulum) - A MicroPython implementation of Reticulum targeting ESP32-S3 and RP2040/Pico W boards, interoperable with reference RNS for LXMF and resource transfers.
 * [svanichkin / go-reticulum](https://github.com/svanichkin/go-reticulum) - A Go implementation of Reticulum ported from the Python reference.
+* [torlando-tech / reticulum-swift](https://github.com/torlando-tech/reticulum-swift) - A Swift implementation of the Reticulum Network Stack for Apple platforms, with TCP, AutoInterface, BLE Mesh, RNode, and Multipeer Connectivity interfaces.
 
 ## Application Protocols
 
@@ -62,6 +63,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [buildwithparallel / reticulum-rnodes](https://github.com/buildwithparallel/reticulum-rnodes) - Hardware-agnostic RNode builds, firmware modifications, and bridge scripts for multi-interface Reticulum networking.
 * [I-AM-ENGINEER / RNode_Halow_Firmware](https://github.com/I-AM-ENGINEER/RNode_Halow_Firmware) - An RNode implementation for Taixin TXW8301 Wi-Fi HaLow bridge devices, using the 802.11ah LMAC layer as a Reticulum-compatible radio transport.
 * [torlando-tech / pyxis](https://github.com/torlando-tech/pyxis) - A T-Deck firmware for LXMF built on microReticulum, supporting RNode LoRa, AutoInterface, TCP, propagation-node sync, and LXST voice calls.
+* [idan2025 / Rnode_Firmware](https://github.com/idan2025/Rnode_Firmware) - RNode firmware for the Seeed Studio SenseCAP T1000-E, based on the nRF52840 and Semtech LR1110.
 
 ## Gateways, Nodes and Deployments
 
@@ -75,6 +77,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [FreeTAKTeam / Reticulum-Community-Hub](https://github.com/FreeTAKTeam/Reticulum-Community-Hub) - A community hub for groups, mission data, and emergency-management interoperability, with a Rust rewrite, LXMF transport adapter, web/desktop app, and TAK connector.
 * [buildwithparallel / haven-manet-ip-mesh-radio](https://github.com/buildwithparallel/haven-manet-ip-mesh-radio) - A MANET IP mesh radio toolkit for OpenWrt/HaLow nodes with Reticulum encrypted overlay integration and ATAK support.
 * [RelayFabric / RelayFabric](https://github.com/RelayFabric/RelayFabric) - A privacy-first, protocol-pluggable gateway bridging Reticulum/LXMF with Signal, Meshtastic, MeshCore, Bitchat, Nostr, XMPP, and other networks.
+* [fotografm / pi-mesh-node-full](https://github.com/fotografm/pi-mesh-node-full) - A Raspberry Pi Zero 2W mesh node with Reticulum/LXMF chat, RTL-SDR waterfall, live dartboard node map, noise-floor monitor, PTY terminal, and Wi-Fi hotspot.
 
 ## Messengers and Voice Clients
 
@@ -97,6 +100,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [torlando-tech / Columba-iOS](https://github.com/torlando-tech/Columba-iOS) - The iOS version of Columba, providing native LXMF messaging over Reticulum networks.
 * [fr33n0w / radio-lxst](https://github.com/fr33n0w/radio-lxst) - Internet radio broadcast over Reticulum LXST with server and client support, compatible with Sideband, Columba, rnphone, and other LXST clients.
 * [thatSFguy / reticulum-group-chat](https://github.com/thatSFguy/reticulum-group-chat) - A pure-Go LXMF group-chat hub that relays encrypted many-to-many text chat over LoRa, TCP, and mixed meshes as a single static binary.
+* [jrl290 / Retichat-ios](https://github.com/jrl290/Retichat-ios) - A decentralized encrypted iOS messenger built on Reticulum and LXMF.
 
 ## NomadNet Clients and Browsers
 
@@ -106,6 +110,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [fr33n0w / rBrowser2](https://github.com/fr33n0w/rBrowser2) - Standalone web-based NomadNet browser with an LXMF messenger, RRC client, BBS client, and RMAP node discovery.
 * [rek2 / Micron-Navigator](https://git.sr.ht/~rek2/Micron-Navigator) - Terminal TUI browser for NomadNet over Reticulum with vim keybinds.
 * [ReticulaLabs / reticula](https://github.com/ReticulaLabs/reticula) - A Rust-based Reticulum messenger and NomadNet browser for the ESP32-based LilyGo TDeck.  Uses the reticulum-sdk.
+* [JamesM92 / NomadPortal](https://github.com/JamesM92/NomadPortal) - A web-based browser for NomadNet nodes with built-in LXMF messaging and optional node hosting.
 
 ## NomadNet Applications and Page Servers
 
@@ -117,6 +122,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [iz0kew / camera-ascii-nomadnet](https://github.com/iz0kew/camera-ascii-nomadnet) - Serves an ONVIF/RTSP camera snapshot as ASCII art on a NomadNet page, with a low-bandwidth mono mode for LoRa interfaces and a Flask web UI for live preview/configuration.
 * [RFnexus / Retipedia](https://github.com/RFnexus/Retipedia) - A searchable, offline `.zim` wiki for NomadNet.
 * [Nezugi / nomadNews](https://github.com/Nezugi/nomadNews) - A community news portal for NomadNet nodes with categories, editorial workflow, comments, breaking news, and an LXMF bot for submissions and subscriptions.
+* [fr33n0w / nomad-server](https://github.com/fr33n0w/nomad-server) - A standalone NomadNet server WebUI with multi-node support, node stats, and crawler blocking.
 
 ## Micron Tools and Publishing
 
@@ -124,6 +130,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [randogoth / md2txt](https://code.randogoth.com/randogoth/md2txt) - Transform Markdown into arcane text formats (including NomadNet format).
 * [RFnexus / micron-parser-js](https://github.com/RFnexus/micron-parser-js) - A JavaScript parser for Micron, a lightweight, terminal-friendly markdown format used in NomadNet and MeshChat.
 * [fr33n0w / micron-composer](https://github.com/fr33n0w/micron-composer) - A powerful WYSIWYG editor for creating NomadNet-ready .mu pages using the Micron markup language.
+* [Quad4-Software / Micron-Parser-Go](https://github.com/Quad4-Software/Micron-Parser-Go) - A Micron parser and HTML renderer for Go and WebAssembly, with ANSI rendering, diagnostics, linting, forms, and NomadNet-compatible parsing.
 
 ## Transports and Network Interfaces
 
@@ -138,6 +145,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [matvik22000 / rns-over-icmp](https://github.com/matvik22000/rns-over-icmp) - This small script allows using ICMP PING packets as a transport layer for Reticulum. It consists of two parts: a client and a server. The server must have a public IP address (or any other way for the client to ping it).
 * [RFnexus / modem73](https://github.com/RFnexus/modem73) - A high-speed HF/VHF/UHF software modem providing KISS over TCP, with Reticulum integration through the modem73interface.
 * [landandair / RNS_Over_Meshtastic](https://github.com/landandair/RNS_Over_Meshtastic) - A Reticulum interface that runs RNS over Meshtastic as the underlying networking layer using existing Meshtastic hardware.
+* [afit21 / Reticulum-Smart-MeshCore-Interface](https://github.com/afit21/Reticulum-Smart-MeshCore-Interface) - A Reticulum interface that routes RNS traffic over MeshCore while preserving the local MeshCore network.
 
 ## LXMF Bots and Automation
 
@@ -165,6 +173,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [fotografm / rns-map](https://github.com/fotografm/rns-map) - A live Reticulum network visualiser showing LXMF, NomadNet, propagation, and audio nodes on a dartboard-style map.
 * [afit21 / rnfs](https://github.com/afit21/rnfs) - A distributed file system for Reticulum using IPFS/Kademlia-style lookup to discover seeders automatically, with CLI and NomadNet gateway support.
 * [roogle-dev / reticulum-phantom](https://github.com/roogle-dev/reticulum-phantom) - Decentralized, end-to-end encrypted P2P file sharing over Reticulum with a torrent-like ghost-file and seeding model.
+* [l5yth / potato-mesh](https://github.com/l5yth/potato-mesh) - A federated node dashboard for local LoRa communities with Meshtastic, MeshCore, and experimental announce-only Reticulum support, live map, messages, telemetry, and federation.
 
 ## Guides and Examples
 
@@ -172,6 +181,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [github.com/markqvist/Reticulum/discussions/1002](https://github.com/markqvist/Reticulum/discussions/1002) - Guide how to run Reticulum over DNS tunnel using Iodine server.
 * [SebastianObi / NomadNet-Pages](https://github.com/SebastianObi/NomadNet-Pages) - Various small example pages/programs for usage with the NomadNet node server or rns_server_page.
 * [reticulum.network/manual/examples.html](https://reticulum.network/manual/examples.html) - Examples of using RNS in official documentation.
+* [thatSFguy / reticulum-specifications](https://github.com/thatSFguy/reticulum-specifications) - Byte-level interoperability specifications for RNS and LXMF, covering wire formats, signing inputs, protocol flows, and implementation gotchas.
 
 ## Community Discussions
 
