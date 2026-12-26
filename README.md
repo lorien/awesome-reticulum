@@ -33,6 +33,9 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [0xSeren / RTReticulum](https://github.com/0xSeren/RTReticulum) - Port of Reticulum Network Stack specifically for embedded microcontrollers.
 * [reticulaLabs / reticulum-sdk](https://github.com/ReticulaLabs/reticulum-sdk) - An extremely stable and high-performance of Reticulum in Rust.  Shown functional on high-bandwidth transport nodes as well as low-resource ESP32 devices. Supports a wide range of interface hardware.
 * [reticulaLabs / reticulum-router](https://github.com/ReticulaLabs/reticulum-router) - A Reticulum transport and tools based on the Rust reticulum-sdk which are well tested and running multiple public Reticulum transport nodes on the network today.
+* [bergie / reticulum-js](https://github.com/bergie/reticulum-js) - A dependency-free JavaScript implementation of the Reticulum Network Stack for browsers, Node.js, and Deno, with LXMF, RFed, rngit, and WebSocket/WebRTC packages.
+* [GlassHaven / Prns](https://github.com/GlassHaven/Prns) - A high-performance Rust implementation of Reticulum built around a `no_std` core for running from microcontrollers to servers, with Rust and TypeScript/JavaScript SDKs.
+* [FreeTAKTeam / LXMF-rs](https://github.com/FreeTAKTeam/LXMF-rs) - A native Rust implementation of the Reticulum Network Stack and LXMF, including an SDK, daemons, CLI tools, and embedded/FFI surfaces.
 
 ## Application Protocols
 
@@ -46,6 +49,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [sergds / RP_RNode_Firmware_CE](https://github.com/sergds/RP_RNode_Firmware_CE) - A slightly opinionated fork of RNode Community Edition aiming to add support for boards based on Raspberry Pi MCUs.
 * [liamcottle / rnode-flasher](https://github.com/liamcottle/rnode-flasher) - A web based firmware flasher for Reticulum / RNode_Firmware.
 * [weltamdraht / ReticulumRasPiRelaySwitch](https://github.com/weltamdraht/ReticulumRasPiRelaySwitch) - This project switches on or off some electrical stuff if an according command is received through Reticulum's lxmf.
+* [attermann / microReticulum_Firmware](https://github.com/attermann/microReticulum_Firmware) - Fork of RNode_Firmware integrating microReticulum to implement a complete, self-contained standalone Reticulum node, with ESP32/nRF52 and native Linux targets.
+* [jrl290 / RTNode-HeltecV4](https://github.com/jrl290/RTNode-HeltecV4) - Standalone Reticulum transport node firmware for the Heltec WiFi LoRa 32 V4 (with V3 support), featuring a configuration portal and BLE support.
 
 ## Gateways, Nodes and Deployments
 
@@ -68,12 +73,14 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [anonmesh / mobile_app](https://github.com/anonmesh/mobile_app/) - anonmesh is a messaging and off-grid transactions over Solana mobile app supported on : iOS / Android.
 * [Colorado-Mesh / mesh-client](https://github.com/Colorado-Mesh/mesh-client) - Cross-platform desktop client for Reticulum (LXMF), Meshtastic, and MeshCore on macOS, Linux, and Windows.
 * [jardous / meshchat](https://github.com/jardous/meshchat) - Two chat console applications. One very simple p2p chat console application over Reticulum. The second can communicate with other LXMF clients (Reticulum MeshChat, Sideband)
+* [torlando-tech / eridanus](https://github.com/torlando-tech/eridanus) - A native Android group chat app for Reticulum Relay Chat (RRC), providing IRC-style chatrooms over Reticulum.
 
 ## NomadNet Clients and Browsers
 
 * [markqvist / NomadNet](https://github.com/markqvist/NomadNet) - Off-grid, resilient mesh communication with strong encryption, forward secrecy and extreme privacy.
 * [Quad4-Software / Ren-Browser](https://github.com/Quad4-Software/Ren-Browser) - A modern browser for the Reticulum Network using Reticulum-Go and Micron-Parser-Go.
 * [fr33n0w / rBrowser](https://github.com/fr33n0w/rBrowser) - A modern, web-based UI for exploring NomadNet nodes and pages over the Reticulum network.
+* [fr33n0w / rBrowser2](https://github.com/fr33n0w/rBrowser2) - Standalone web-based NomadNet browser with an LXMF messenger, RRC client, BBS client, and RMAP node discovery.
 * [rek2 / Micron-Navigator](https://git.sr.ht/~rek2/Micron-Navigator) - Terminal TUI browser for NomadNet over Reticulum with vim keybinds.
 * [ReticulaLabs / reticula](https://github.com/ReticulaLabs/reticula) - A Rust-based Reticulum messenger and NomadNet browser for the ESP32-based LilyGo TDeck.  Uses the reticulum-sdk.
 
@@ -85,6 +92,7 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [AutumnSpark1226 / nomadForum](https://github.com/AutumnSpark1226/nomadForum) - A forum application for the NomadNetwork.
 * [voidw0rks/nomad-pages](https://codeberg.org/voidw0rks/nomad-pages) - A very simple page server for nomadnet, nomadnet-node compatible.
 * [iz0kew / camera-ascii-nomadnet](https://github.com/iz0kew/camera-ascii-nomadnet) - Serves an ONVIF/RTSP camera snapshot as ASCII art on a NomadNet page, with a low-bandwidth mono mode for LoRa interfaces and a Flask web UI for live preview/configuration.
+* [RFnexus / Retipedia](https://github.com/RFnexus/Retipedia) - A searchable, offline `.zim` wiki for NomadNet.
 
 ## Micron Tools and Publishing
 
@@ -125,6 +133,8 @@ Also available at [awesome-reticulum.net](https://awesome-reticulum.net)
 * [SebastianObi / RNS-Tools](https://github.com/SebastianObi/RNS-Tools) - Various small programs and tools which use the Reticulum Network Stack RNS
 * [SebastianObi / LXMF-Tools](https://github.com/SebastianObi/LXMF-Tools) - Various small programs and tools which use the message protocol LXMF.
 * [CyberKiska / lxmf-vanity-address-generator-py](https://github.com/CyberKiska/lxmf-vanity-address-generator-py) - A simple CLI tool to generate LXMF vanity addresses in Reticulum network.
+* [attermann / ReticulumAPI](https://github.com/attermann/ReticulumAPI) - REST and WebSocket API daemon that exposes Reticulum identities, destinations, announces, paths, packets, and links over HTTP(S) and WS(S).
+* [RFnexus / Reticulated](https://github.com/RFnexus/Reticulated) - Reticulum network simulator that spawns live, interactive instances controllable from a node-based web UI, with configurable topology, bitrate, MTU, and path loss.
 
 ## Guides and Examples
 
